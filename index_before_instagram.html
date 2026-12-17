@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frost Boost Zone — Premium Free Fire Likes Boosting Platform</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        neon: { blue: '#00d4ff', purple: '#8b5cf6', pink: '#ec4899', cyan: '#06ffd0' },
+        dark: { 900: '#0a0a0f', 800: '#12121a', 700: '#1a1a2e', 600: '#222240' }
+      },
+      fontFamily: { inter: ['Inter', 'sans-serif'] }
+    }
+  }
+}
+</script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background: #0a0a0f; color: #e0e0e0; overflow-x: hidden; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0a0a0f; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #00d4ff, #8b5cf6); border-radius: 3px; }
+
+/* Neon Glow Effects */
+.neon-text { text-shadow: 0 0 10px rgba(0,212,255,0.5), 0 0 20px rgba(0,212,255,0.3), 0 0 40px rgba(0,212,255,0.1); }
+.neon-text-purple { text-shadow: 0 0 10px rgba(139,92,246,0.5), 0 0 20px rgba(139,92,246,0.3); }
+.neon-text-pink { text-shadow: 0 0 10px rgba(236,72,153,0.5), 0 0 20px rgba(236,72,153,0.3); }
+.neon-border { border: 1px solid rgba(0,212,255,0.3); box-shadow: 0 0 15px rgba(0,212,255,0.1), inset 0 0 15px rgba(0,212,255,0.05); }
+.neon-border-purple { border: 1px solid rgba(139,92,246,0.3); box-shadow: 0 0 15px rgba(139,92,246,0.1), inset 0 0 15px rgba(139,92,246,0.05); }
+.neon-border-pink { border: 1px solid rgba(236,72,153,0.3); box-shadow: 0 0 15px rgba(236,72,153,0.1), inset 0 0 15px rgba(236,72,153,0.05); }
+
+/* Glassmorphism */
+.glass { background: rgba(18,18,26,0.6); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.05); }
+.glass-strong { background: rgba(18,18,26,0.85); backdrop-filter: blur(30px); -webkit-backdrop-filter: blur(30px); border: 1px solid rgba(255,255,255,0.08); }
+
+/* Logo Glow */
+.logo-glow { filter: drop-shadow(0 0 8px rgba(0,212,255,0.6)) drop-shadow(0 0 20px rgba(139,92,246,0.4)); transition: all 0.5s ease; }
+.logo-glow:hover { filter: drop-shadow(0 0 15px rgba(0,212,255,0.9)) drop-shadow(0 0 35px rgba(139,92,246,0.7)) drop-shadow(0 0 50px rgba(236,72,153,0.3)); transform: scale(1.08); }
+
+/* Animated Gradient Background */
+.gradient-bg { background: linear-gradient(135deg, #0a0a0f 0%, #12121a 25%, #1a0a2e 50%, #0a1a2e 75%, #0a0a0f 100%); background-size: 400% 400%; animation: gradientShift 15s ease infinite; }
+@keyframes gradientShift { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
+
+/* Particles */
+.particle { position: absolute; border-radius: 50%; pointer-events: none; animation: floatUp linear infinite; }
+@keyframes floatUp { 0%{transform:translateY(100vh) scale(0);opacity:0} 10%{opacity:1} 90%{opacity:1} 100%{transform:translateY(-10vh) scale(1);opacity:0} }
+
+/* Floating Like Icons */
+.float-like { position: absolute; animation: floatLike 6s ease-in-out infinite; opacity: 0.15; pointer-events: none; }
+@keyframes floatLike { 0%,100%{transform:translateY(0) rotate(0deg)} 25%{transform:translateY(-20px) rotate(5deg)} 50%{transform:translateY(-10px) rotate(-3deg)} 75%{transform:translateY(-25px) rotate(4deg)} }
+
+/* Card Hover */
+.card-hover { transition: all 0.4s cubic-bezier(0.25,0.46,0.45,0.94); }
+.card-hover:hover { transform: translateY(-8px); box-shadow: 0 0 30px rgba(0,212,255,0.2), 0 0 60px rgba(139,92,246,0.1), 0 20px 40px rgba(0,0,0,0.4); border-color: rgba(0,212,255,0.5); }
+
+/* Button Glow */
+.btn-glow { position: relative; overflow: hidden; transition: all 0.3s ease; }
+.btn-glow::before { content: ''; position: absolute; top: -2px; left: -2px; right: -2px; bottom: -2px; background: linear-gradient(45deg, #00d4ff, #8b5cf6, #ec4899, #00d4ff); background-size: 400%; z-index: -1; border-radius: inherit; animation: borderGlow 3s linear infinite; opacity: 0; transition: opacity 0.3s ease; }
+.btn-glow:hover::before { opacity: 1; }
+.btn-glow:hover { transform: translateY(-2px); box-shadow: 0 0 25px rgba(0,212,255,0.4); }
+@keyframes borderGlow { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
+
+/* Progress Bar */
+.progress-bar { background: linear-gradient(90deg, #00d4ff, #8b5cf6, #ec4899); background-size: 200% 100%; animation: progressGlow 2s linear infinite; }
+@keyframes progressGlow { 0%{background-position:0% 0%} 100%{background-position:200% 0%} }
+
+/* Pulse */
+.pulse-neon { animation: pulseNeon 2s ease-in-out infinite; }
+@keyframes pulseNeon { 0%,100%{box-shadow: 0 0 5px rgba(0,212,255,0.3)} 50%{box-shadow: 0 0 20px rgba(0,212,255,0.6), 0 0 40px rgba(139,92,246,0.3)} }
+
+/* Reveal Animation */
+.reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16,1,0.3,1); }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+
+/* Watermark */
+.watermark { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); opacity: 0.04; pointer-events: none; filter: blur(2px); }
+
+/* Section transitions */
+.page-section { display: none; animation: fadeInPage 0.5s ease forwards; }
+.page-section.active { display: block; }
+@keyframes fadeInPage { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+
+/* Modal */
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(8px); z-index: 100; display: none; align-items: center; justify-content: center; }
+.modal-overlay.show { display: flex; animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+
+/* Toast */
+.toast { position: fixed; top: 20px; right: 20px; z-index: 200; transform: translateX(120%); transition: transform 0.4s cubic-bezier(0.25,0.46,0.45,0.94); }
+.toast.show { transform: translateX(0); }
+
+/* Social button glow */
+.social-glow { transition: all 0.3s ease; }
+.social-glow:hover { box-shadow: 0 0 20px rgba(0,212,255,0.5), 0 0 40px rgba(139,92,246,0.3); transform: translateY(-2px); }
+
+/* Counter */
+.counter-num { font-variant-numeric: tabular-nums; }
+
+/* Input focus */
+.input-neon:focus { border-color: rgba(0,212,255,0.6); box-shadow: 0 0 15px rgba(0,212,255,0.15); outline: none; }
+
+/* Mobile menu */
+.mobile-menu { transform: translateX(100%); transition: transform 0.3s ease; }
+.mobile-menu.open { transform: translateX(0); }
+
+/* Stat widget */
+.stat-glow { position: relative; }
+.stat-glow::after { content: ''; position: absolute; bottom: 0; left: 10%; right: 10%; height: 1px; background: linear-gradient(90deg, transparent, rgba(0,212,255,0.5), transparent); }
+
+/* Neon line */
+.neon-line { height: 1px; background: linear-gradient(90deg, transparent, rgba(0,212,255,0.6), rgba(139,92,246,0.6), transparent); }
+
+/* Tabs */
+.tab-btn { transition: all 0.3s ease; }
+.tab-btn.active { background: linear-gradient(135deg, rgba(0,212,255,0.15), rgba(139,92,246,0.15)); border-color: rgba(0,212,255,0.4); color: #00d4ff; }
+</style>
+</head>
+<body class="gradient-bg">
+
+<!-- Particles Container -->
+<div id="particles" class="fixed inset-0 pointer-events-none z-0"></div>
+
+<!-- Toast Notification -->
+<div id="toast" class="toast glass-strong rounded-xl px-6 py-4 flex items-center gap-3 max-w-sm">
+  <div id="toast-icon"></div>
+  <span id="toast-msg" class="text-sm"></span>
+</div>
+
+<!-- Navigation -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="flex items-center justify-between h-16 md:h-20">
+      <!-- Logo -->
+      <a href="#" onclick="showPage('home')" class="flex items-center gap-3 group">
+        <img src="https://z-cdn-media.chatglm.cn/files/461b3612-7342-47e8-8b05-4039623a827a.jpeg?auth_key=1874765234-a3056a92981c4855a8a7c9c472b11010-0-b21811d6ef02195cc58363881c0d15f0" alt="Frost Boost Zone" class="logo-glow w-10 h-10 md:w-12 md:h-12 rounded-xl object-cover">
+        <div>
+          <span class="text-base md:text-lg font-bold bg-gradient-to-r from-neon-blue via-neon-purple to-neon-pink bg-clip-text text-transparent">Frost Boost Zone</span>
+        </div>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden lg:flex items-center gap-1">
+        <a href="#" onclick="showPage('home')" class="nav-link px-4 py-2 rounded-lg text-sm text-gray-400 hover:text-neon-blue hover:bg-white/5 transition-all duration-300">Home</a>
+        <a href="#" onclick="showPage('pricing')" class="nav-link px-4 py-2 rounded-lg text-sm text-gray-400 hover:text-neon-blue hover:bg-white/5 transition-all duration-300">Pricing</a>
+        <a href="#" onclick="showPage('order')" class="nav-link px-4 py-2 rounded-lg text-sm text-gray-400 hover:text-neon-blue hover:bg-white/5 transition-all duration-300">Order</a>
+        <a href="#" onclick="showPage('dashboard')" class="nav-link px-4 py-2 rounded-lg text-sm text-gray-400 hover:text-neon-blue hover:bg-white/5 transition-all duration-300">Dashboard</a>
+        <a href="#" onclick="showPage('referral')" class="nav-link px-4 py-2 rounded-lg text-sm text-gray-400 hover:text-neon-blue hover:bg-white/5 transition-all duration-300">Referral</a>
+        <a href="#" onclick="showPage('support')" class="nav-link px-4 py-2 rounded-lg text-sm text-gray-400 hover:text-neon-blue hover:bg-white/5 transition-all duration-300">Support</a>
+      </div>
+
+      <!-- Right Side -->
+      <div class="flex items-center gap-2 md:gap-3">
+        <a href="https://t.me/Low_priceee_bot" target="_blank" class="hidden md:flex items-center gap-2 px-3 py-2 rounded-lg text-xs font-medium text-[#229ED9] border border-[#229ED9]/30 hover:bg-[#229ED9]/10 transition-all social-glow">
+          <i data-lucide="send" class="w-3.5 h-3.5"></i> Telegram
+        </a>
+        <a href="https://instagram.com/ffboostzone" target="_blank" class="hidden md:flex items-center gap-2 px-3 py-2 rounded-lg text-xs font-medium text-gradient-to-r from-purple-400 to-pink-400 border border-pink-500/30 hover:bg-pink-500/10 transition-all social-glow" style="color:#E1306C;border-color:rgba(225,48,108,0.3)">
+          <i data-lucide="instagram" class="w-3.5 h-3.5"></i> Instagram
+        </a>
+        <button onclick="showAuthModal('login')" id="loginBtn" class="px-4 py-2 rounded-lg text-xs font-semibold text-neon-blue border border-neon-blue/30 hover:bg-neon-blue/10 transition-all">Login</button>
+        <button onclick="showAuthModal('signup')" id="signupBtn" class="hidden md:block px-4 py-2 rounded-lg text-xs font-semibold text-dark-900 bg-gradient-to-r from-neon-blue to-neon-purple hover:shadow-lg hover:shadow-neon-blue/20 transition-all">Signup</button>
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-gray-400 hover:text-white transition-colors">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="mobile-menu fixed inset-y-0 right-0 w-72 glass-strong z-50 p-6">
+  <div class="flex justify-end mb-8">
+    <button onclick="toggleMobileMenu()" class="text-gray-400 hover:text-white"><i data-lucide="x" class="w-6 h-6"></i></button>
+  </div>
+  <div class="flex flex-col gap-2">
+    <a href="#" onclick="showPage('home');toggleMobileMenu()" class="px-4 py-3 rounded-lg text-gray-300 hover:text-neon-blue hover:bg-white/5 transition-all">Home</a>
+    <a href="#" onclick="showPage('pricing');toggleMobileMenu()" class="px-4 py-3 rounded-lg text-gray-300 hover:text-neon-blue hover:bg-white/5 transition-all">Pricing</a>
+    <a href="#" onclick="showPage('order');toggleMobileMenu()" class="px-4 py-3 rounded-lg text-gray-300 hover:text-neon-blue hover:bg-white/5 transition-all">Order</a>
+    <a href="#" onclick="showPage('dashboard');toggleMobileMenu()" class="px-4 py-3 rounded-lg text-gray-300 hover:text-neon-blue hover:bg-white/5 transition-all">Dashboard</a>
+    <a href="#" onclick="showPage('referral');toggleMobileMenu()" class="px-4 py-3 rounded-lg text-gray-300 hover:text-neon-blue hover:bg-white/5 transition-all">Referral</a>
+    <a href="#" onclick="showPage('support');toggleMobileMenu()" class="px-4 py-3 rounded-lg text-gray-300 hover:text-neon-blue hover:bg-white/5 transition-all">Support</a>
+    <div class="neon-line my-4"></div>
+    <a href="https://t.me/Low_priceee_bot" target="_blank" class="flex items-center gap-3 px-4 py-3 rounded-lg text-[#229ED9] hover:bg-[#229ED9]/10 transition-all">
+      <i data-lucide="send" class="w-4 h-4"></i> Join Telegram
+    </a>
+    <a href="https://instagram.com/ffboostzone" target="_blank" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-pink-500/10 transition-all" style="color:#E1306C">
+      <i data-lucide="instagram" class="w-4 h-4"></i> Follow Instagram
+    </a>
+  </div>
+</div>
+
+<!-- Auth Modal -->
+<div id="authModal" class="modal-overlay">
+  <div class="glass-strong rounded-2xl p-8 w-full max-w-md mx-4 relative neon-border">
+    <button onclick="closeAuthModal()" class="absolute top-4 right-4 text-gray-500 hover:text-white transition-colors"><i data-lucide="x" class="w-5 h-5"></i></button>
+    <div id="authContent"></div>
+  </div>
+</div>
+
+<!-- ========== HOME PAGE ========== -->
+<section id="page-home" class="page-section active">
+  <!-- Hero -->
+  <div class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <!-- Background Effects -->
+    <div class="absolute inset-0">
+      <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-neon-blue/10 rounded-full blur-[120px] animate-pulse"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-neon-purple/10 rounded-full blur-[120px] animate-pulse" style="animation-delay:1s"></div>
+      <div class="absolute top-1/2 left-1/2 w-64 h-64 bg-neon-pink/5 rounded-full blur-[100px] animate-pulse" style="animation-delay:2s"></div>
+    </div>
+    <!-- Watermark -->
+    <img src="https://z-cdn-media.chatglm.cn/files/461b3612-7342-47e8-8b05-4039623a827a.jpeg?auth_key=1874765234-a3056a92981c4855a8a7c9c472b11010-0-b21811d6ef02195cc58363881c0d15f0" class="watermark w-[500px] h-[500px] object-cover rounded-full" alt="">
+    <!-- Floating Like Icons -->
+    <div class="float-like top-[15%] left-[10%] text-neon-blue text-4xl" style="animation-delay:0s"><i data-lucide="heart" class="w-10 h-10"></i></div>
+    <div class="float-like top-[25%] right-[15%] text-neon-pink text-3xl" style="animation-delay:1s"><i data-lucide="heart" class="w-8 h-8"></i></div>
+    <div class="float-like bottom-[20%] left-[20%] text-neon-purple text-5xl" style="animation-delay:2s"><i data-lucide="heart" class="w-12 h-12"></i></div>
+    <div class="float-like top-[60%] right-[10%] text-neon-cyan text-3xl" style="animation-delay:0.5s"><i data-lucide="heart" class="w-8 h-8"></i></div>
+    <div class="float-like bottom-[35%] right-[30%] text-neon-blue text-4xl" style="animation-delay:1.5s"><i data-lucide="heart" class="w-10 h-10"></i></div>
+    <div class="float-like top-[40%] left-[5%] text-neon-pink text-2xl" style="animation-delay:3s"><i data-lucide="heart" class="w-6 h-6"></i></div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto pt-20">
+      <div class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full glass neon-border mb-8">
+        <span class="w-2 h-2 rounded-full bg-neon-cyan animate-pulse"></span>
+        <span class="text-xs font-medium text-neon-blue tracking-wider uppercase">Premium Gaming Service</span>
+      </div>
+      <h1 class="reveal reveal-delay-1 text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-[1.05] tracking-tight mb-6">
+        <span class="text-white">Boost Your Free Fire</span><br>
+        <span class="bg-gradient-to-r from-neon-blue via-neon-purple to-neon-pink bg-clip-text text-transparent neon-text">Profile Likes Instantly</span>
+      </h1>
+      <p class="reveal reveal-delay-2 text-base md:text-lg text-gray-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+        Premium likes boosting platform trusted by thousands of gamers. Fast delivery, secure payments, and 24/7 support.
+      </p>
+      <div class="reveal reveal-delay-3 flex flex-wrap items-center justify-center gap-3 md:gap-4">
+        <button onclick="showPage('order')" class="btn-glow px-8 py-4 rounded-xl font-semibold text-sm bg-gradient-to-r from-neon-blue to-neon-purple text-dark-900 hover:shadow-xl transition-all">
+          <span class="flex items-center gap-2"><i data-lucide="zap" class="w-4 h-4"></i> Buy Likes</span>
+        </button>
+        <button onclick="showPage('pricing')" class="px-8 py-4 rounded-xl font-semibold text-sm text-white glass neon-border hover:bg-white/5 transition-all">
+          <span class="flex items-center gap-2"><i data-lucide="crown" class="w-4 h-4"></i> View Pricing</span>
+        </button>
+        <a href="https://t.me/Low_priceee_bot" target="_blank" class="px-6 py-4 rounded-xl font-semibold text-sm text-[#229ED9] border border-[#229ED9]/30 hover:bg-[#229ED9]/10 transition-all social-glow">
+          <span class="flex items-center gap-2"><i data-lucide="send" class="w-4 h-4"></i> Telegram</span>
+        </a>
+        <a href="https://instagram.com/ffboostzone" target="_blank" class="px-6 py-4 rounded-xl font-semibold text-sm border border-pink-500/30 hover:bg-pink-500/10 transition-all social-glow" style="color:#E1306C">
+          <span class="flex items-center gap-2"><i data-lucide="instagram" class="w-4 h-4"></i> Instagram</span>
+        </a>
+      </div>
+    </div>
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
+      <span class="text-xs text-gray-500 tracking-widest uppercase">Scroll</span>
+      <i data-lucide="chevron-down" class="w-4 h-4 text-gray-500"></i>
+    </div>
+  </div>
+
+  <!-- Live Counters -->
+  <div class="relative z-10 py-16 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+        <div class="reveal glass rounded-2xl p-6 text-center neon-border card-hover">
+          <div class="text-3xl md:text-4xl font-black text-neon-blue neon-text counter-num" data-target="15847">0</div>
+          <div class="text-xs text-gray-500 mt-2 uppercase tracking-wider">Likes Delivered Today</div>
+        </div>
+        <div class="reveal reveal-delay-1 glass rounded-2xl p-6 text-center neon-border-purple card-hover">
+          <div class="text-3xl md:text-4xl font-black text-neon-purple neon-text-purple counter-num" data-target="342">0</div>
+          <div class="text-xs text-gray-500 mt-2 uppercase tracking-wider">Active Orders</div>
+        </div>
+        <div class="reveal reveal-delay-2 glass rounded-2xl p-6 text-center neon-border-pink card-hover">
+          <div class="text-3xl md:text-4xl font-black text-neon-pink neon-text-pink counter-num" data-target="8956">0</div>
+          <div class="text-xs text-gray-500 mt-2 uppercase tracking-wider">Registered Users</div>
+        </div>
+        <div class="reveal reveal-delay-3 glass rounded-2xl p-6 text-center neon-border card-hover">
+          <div class="text-3xl md:text-4xl font-black text-neon-cyan counter-num" data-target="12450">0</div>
+          <div class="text-xs text-gray-500 mt-2 uppercase tracking-wider">Completed Orders</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features Preview -->
+  <div class="relative z-10 py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="reveal text-3xl md:text-4xl font-bold text-white mb-4">Why Choose <span class="bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent">Frost Boost Zone</span></h2>
+        <p class="reveal reveal-delay-1 text-gray-500 max-w-xl mx-auto">The most trusted and premium likes boosting platform for Garena Free Fire.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="reveal glass rounded-2xl p-8 neon-border card-hover group">
+          <div class="w-14 h-14 rounded-xl bg-neon-blue/10 flex items-center justify-center mb-6 group-hover:bg-neon-blue/20 transition-colors">
+            <i data-lucide="zap" class="w-7 h-7 text-neon-blue"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">Instant Delivery</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Likes start delivering within minutes of order confirmation. No waiting, no delays.</p>
+        </div>
+        <div class="reveal reveal-delay-1 glass rounded-2xl p-8 neon-border-purple card-hover group">
+          <div class="w-14 h-14 rounded-xl bg-neon-purple/10 flex items-center justify-center mb-6 group-hover:bg-neon-purple/20 transition-colors">
+            <i data-lucide="shield-check" class="w-7 h-7 text-neon-purple"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">100% Secure</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Your account safety is our priority. We use safe methods that won't risk your account.</p>
+        </div>
+        <div class="reveal reveal-delay-2 glass rounded-2xl p-8 neon-border-pink card-hover group">
+          <div class="w-14 h-14 rounded-xl bg-neon-pink/10 flex items-center justify-center mb-6 group-hover:bg-neon-pink/20 transition-colors">
+            <i data-lucide="headphones" class="w-7 h-7 text-neon-pink"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">24/7 Support</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Our support team is always available on Telegram and Instagram to help you.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pricing Preview on Home -->
+  <div class="relative z-10 py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="reveal text-3xl md:text-4xl font-bold text-white mb-4">Popular <span class="bg-gradient-to-r from-neon-purple to-neon-pink bg-clip-text text-transparent">Packages</span></h2>
+        <p class="reveal reveal-delay-1 text-gray-500">Choose the perfect plan for your profile growth</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5" id="homePricingCards"></div>
+      <div class="reveal text-center mt-10">
+        <button onclick="showPage('pricing')" class="btn-glow px-8 py-3 rounded-xl font-semibold text-sm text-white glass neon-border hover:bg-white/5 transition-all">
+          View All Plans <i data-lucide="arrow-right" class="w-4 h-4 inline ml-1"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PRICING PAGE ========== -->
+<section id="page-pricing" class="page-section">
+  <div class="min-h-screen pt-28 pb-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <div class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full glass neon-border-purple mb-6">
+          <i data-lucide="crown" class="w-4 h-4 text-neon-purple"></i>
+          <span class="text-xs font-medium text-neon-purple tracking-wider uppercase">Pricing Plans</span>
+        </div>
+        <h1 class="reveal reveal-delay-1 text-4xl md:text-5xl font-black text-white mb-4">Choose Your <span class="bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent">Boost Plan</span></h1>
+        <p class="reveal reveal-delay-2 text-gray-500 max-w-xl mx-auto">Affordable plans designed for every gamer. Start boosting your profile today.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="pricingCards"></div>
+
+      <!-- Custom Pack -->
+      <div class="reveal mt-10 glass rounded-2xl p-8 md:p-10 neon-border-pink max-w-2xl mx-auto text-center">
+        <div class="float-like text-neon-pink" style="position:relative;top:0;left:0;opacity:0.2;margin:0 auto 1rem;display:inline-block"><i data-lucide="heart" class="w-8 h-8"></i></div>
+        <h3 class="text-2xl font-bold text-white mb-2">Custom Pack</h3>
+        <p class="text-gray-400 text-sm mb-6">Need a specific number of likes? We've got you covered.</p>
+        <div class="flex flex-col sm:flex-row gap-4 items-center justify-center">
+          <input type="number" id="customLikes" placeholder="Enter likes amount" min="100" class="input-neon w-full sm:w-48 px-4 py-3 rounded-xl bg-dark-800 border border-white/10 text-white text-sm placeholder-gray-600 transition-all">
+          <button onclick="requestCustomPack()" class="btn-glow w-full sm:w-auto px-8 py-3 rounded-xl font-semibold text-sm bg-gradient-to-r from-neon-pink to-neon-purple text-white transition-all">
+            Request Quote
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ORDER PAGE ========== -->
+<section id="page-order" class="page-section">
+  <div class="min-h-screen pt-28 pb-20 px-4">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <div class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full glass neon-border mb-6">
+          <i data-lucide="shopping-cart" class="w-4 h-4 text-neon-blue"></i>
+          <span class="text-xs font-medium text-neon-blue tracking-wider uppercase">Place Order</span>
+        </div>
+        <h1 class="reveal reveal-delay-1 text-4xl md:text-5xl font-black text-white mb-4">Boost Your <span class="bg-gradient-to-r from-neon-blue to-neon-cyan bg-clip-text text-transparent">Profile Now</span></h1>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8">
+        <!-- Payment Steps -->
+        <div class="reveal space-y-6">
+          <div class="glass rounded-2xl p-6 neon-border">
+            <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2"><i data-lucide="credit-card" class="w-5 h-5 text-neon-blue"></i> Payment Steps</h3>
+            <div class="space-y-4">
+              <div class="flex items-start gap-4">
+                <div class="w-8 h-8 rounded-lg bg-neon-blue/10 flex items-center justify-center flex-shrink-0"><span class="text-neon-blue font-bold text-sm">1</span></div>
+                <div><p class="text-sm text-white font-medium">Scan QR Code</p><p class="text-xs text-gray-500">Use any UPI app to scan the QR code below</p></div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="w-8 h-8 rounded-lg bg-neon-purple/10 flex items-center justify-center flex-shrink-0"><span class="text-neon-purple font-bold text-sm">2</span></div>
+                <div><p class="text-sm text-white font-medium">Make Payment</p><p class="text-xs text-gray-500">Pay the exact amount for your selected package</p></div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="w-8 h-8 rounded-lg bg-neon-pink/10 flex items-center justify-center flex-shrink-0"><span class="text-neon-pink font-bold text-sm">3</span></div>
+                <div><p class="text-sm text-white font-medium">Copy UTR ID</p><p class="text-xs text-gray-500">Find the UTR/reference number in your payment confirmation</p></div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="w-8 h-8 rounded-lg bg-neon-cyan/10 flex items-center justify-center flex-shrink-0"><span class="text-neon-cyan font-bold text-sm">4</span></div>
+                <div><p class="text-sm text-white font-medium">Submit Order</p><p class="text-xs text-gray-500">Fill the form with your details and UTR ID</p></div>
+              </div>
+            </div>
+          </div>
+          <!-- QR Code -->
+          <div class="glass rounded-2xl p-6 neon-border-purple text-center">
+            <p class="text-sm text-gray-400 mb-4">Scan to Pay via UPI</p>
+            <img src="upi-qr.jpg" alt="UPI QR Code for sunil11111@fam" class="w-48 h-48 mx-auto rounded-xl object-contain bg-white p-2 pulse-neon">
+            <p class="text-xs text-gray-400 mt-3">Pay using any UPI app</p>
+            <div class="mt-3 flex items-center justify-center gap-2 flex-wrap">
+              <span class="text-sm font-bold text-neon-cyan select-all">sunil11111@fam</span>
+              <button type="button" onclick="navigator.clipboard?.writeText('sunil11111@fam').then(()=>alert('UPI ID copied'))" class="text-xs px-3 py-2 rounded-lg border border-white/20 text-white">Copy UPI ID</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Form -->
+        <div class="reveal reveal-delay-2">
+          <div class="glass rounded-2xl p-6 md:p-8 neon-border">
+            <h3 class="text-lg font-bold text-white mb-6 flex items-center gap-2"><i data-lucide="file-text" class="w-5 h-5 text-neon-purple"></i> Order Details</h3>
+            <form id="orderForm" onsubmit="submitOrder(event)" class="space-y-5">
+              <div>
+                <label class="block text-xs font-medium text-gray-400 mb-2 uppercase tracking-wider">Game Name *</label>
+                <input type="text" id="gameName" required placeholder="Your Free Fire IGN" class="input-neon w-full px-4 py-3 rounded-xl bg-dark-800 border border-white/10 text-white text-sm placeholder-gray-600 transition-all">
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-gray-400 mb-2 uppercase tracking-wider">Game UID *</label>
+                <input type="text" id="gameUID" required placeholder="e.g. 1234567890" pattern="[0-9]{8,15}" title="Enter valid UID (8-15 digits)" class="input-neon w-full px-4 py-3 rounded-xl bg-dark-800 border border-white/10 text-white text-sm placeholder-gray-600 transition-all">
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-gray-400 mb-2 uppercase tracking-wider">Select Package *</label>
+                <select id="orderPackage" required class="input-neon w-full px-4 py-3 rounded-xl bg-dark-800 border border-white/10 text-white text-sm transition-all appearance-none cursor-pointer">
+                  <option value="" class="text-gray-600">Choose a package</option>
+                  <option value="demo">Demo Pack — 200 Likes — ₹20</option>
+                  <option value="1month">1 Month Pack — 7,800 Likes — ₹150</option>
+                  <option value="2month">2 Month Pack — 15,600 Likes — ₹300</option>
+                  <option value="3month">3 Month Pack — 23,400 Likes — ₹425</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-gray-400 mb-2 uppercase tracking-wider">Payment UTR ID *</label>
+                <input type="text" id="paymentUTR" required placeholder="e.g. 432156789012" pattern="[0-9A-Za-z]{8,20}" title="Enter valid UTR (8-20 alphanumeric characters)" class="input-neon w-full px-4 py-3 rounded-xl bg-dark-800 border border-white/10 text-white text-sm placeholder-gray-600 transition-all">
+                <p class="text-xs text-gray-600 mt-1">Find this in your UPI payment confirmation message</p>
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-gray-400 mb-2 uppercase tracking-wider">Payment Screenshot</label>
+                <div class="relative">
+                  <input type="file" id="paymentSS" accept="image/*" class="hidden" onchange="handleSSUpload(this)">
+                  <label for="paymentSS" class="flex items-center justify-center gap-3 w-full px-4 py-6 rounded-xl bg-dark-800 border-2 border-dashed border-white/10 text-gray-500 text-sm cursor-pointer hover:border-neon-blue/30 hover:text-neon-blue transition-all">
+                    <i data-lucide="upload" class="w-5 h-5"></i>
+                    <span id="ssLabel">Upload Screenshot (Optional)</span>
+                  </label>
+                </div>
+              </div>
+              <button type="submit" class="btn-glow w-full py-4 rounded-xl font-bold text-sm bg-gradient-to-r from-neon-blue via-neon-purple to-neon-pink text-dark-900 transition-all">
+                <span class="flex items-center justify-center gap-2"><i data-lucide="send" class="w-4 h-4"></i> Submit Order</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Order Result -->
+      <div id="orderResult" class="hidden mt-8 glass rounded-2xl p-8 neon-border text-center max-w-lg mx-auto">
+        <div class="w-16 h-16 rounded-full bg-green-500/10 flex items-center justify-center mx-auto mb-4">
+          <i data-lucide="check-circle" class="w-8 h-8 text-green-400"></i>
+        </div>
+        <h3 class="text-xl font-bold text-white mb-2">Order Submitted!</h3>
+        <div id="orderDetails" class="space-y-2 text-sm text-gray-400"></div>
+        <button onclick="document.getElementById('orderResult').classList.add('hidden');showPage('dashboard')" class="mt-6 px-6 py-3 rounded-xl text-sm font-semibold text-neon-blue border border-neon-blue/30 hover:bg-neon-blue/10 transition-all">View in Dashboard</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== DASHBOARD PAGE ========== -->
+<section id="page-dashboard" class="page-section">
+  <div class="min-h-screen pt-28 pb-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-center justify-between mb-10">
+        <div>
+          <h1 class="reveal text-3xl md:text-4xl font-black text-white mb-2">My <span class="bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent">Dashboard</span></h1>
+          <p class="reveal reveal-delay-1 text-sm text-gray-500" id="dashWelcome">Welcome back, Gamer</p>
+        </div>
+        <div class="reveal reveal-delay-2 flex gap-3 mt-4 md:mt-0">
+          <button onclick="showPage('order')" class="btn-glow px-6 py-3 rounded-xl font-semibold text-sm bg-gradient-to-r from-neon-blue to-neon-purple text-dark-900 transition-all">
+            <span class="flex items-center gap-2"><i data-lucide="plus" class="w-4 h-4"></i> New Order</span>
+          </button>
+          <button onclick="logoutUser()" class="px-6 py-3 rounded-xl font-semibold text-sm text-gray-400 border border-white/10 hover:bg-white/5 transition-all">
+            <span class="flex items-center gap-2"><i data-lucide="log-out" class="w-4 h-4"></i> Logout</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="reveal grid grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+        <div class="glass rounded-2xl p-5 neon-border stat-glow">
+          <p class="text-xs text-gray-500 uppercase tracking-wider mb-1">Wallet Balance</p>
+          <p class="text-2xl font-bold text-neon-blue" id="walletBalance">₹0</p>
+        </div>
+        <div class="glass rounded-2xl p-5 neon-border-purple stat-glow">
+          <p class="text-xs text-gray-500 uppercase tracking-wider mb-1">Total Orders</p>
+          <p class="text-2xl font-bold text-neon-purple" id="totalOrders">0</p>
+        </div>
+        <div class="glass rounded-2xl p-5 neon-border-pink stat-glow">
+          <p class="text-xs text-gray-500 uppercase tracking-wider mb-1">Active Orders</p>
+          <p class="text-2xl font-bold text-neon-pink" id="activeOrders">0</p>
+        </div>
+        <div class="glass rounded-2xl p-5 neon-border stat-glow">
+          <p class="text-xs text-gray-500 uppercase tracking-wider mb-1">Total Likes</p>
+          <p class="text-2xl font-bold text-neon-cyan" id="totalLikes">0</p>
+        </div>
+      </div>
+
+      <!-- Orders List -->
+      <div class="reveal glass rounded-2xl p-6 md:p-8 neon-border">
+        <div class="flex items-center justify-between mb-6">
+          <h3 class="text-lg font-bold text-white flex items-center gap-2"><i data-lucide="package" class="w-5 h-5 text-neon-blue"></i> Order History</h3>
+          <div class="flex gap-2">
+            <button onclick="filterOrders('all')" class="tab-btn active px-3 py-1.5 rounded-lg text-xs border border-white/10 text-gray-400 transition-all" data-filter="all">All</button>
+            <button onclick="filterOrders('pending')" class="tab-btn px-3 py-1.5 rounded-lg text-xs border border-white/10 text-gray-400 transition-all" data-filter="pending">Pending</button>
+            <button onclick="filterOrders('approved')" class="tab-btn px-3 py-1.5 rounded-lg text-xs border border-white/10 text-gray-400 transition-all" data-filter="approved">Active</button>
+            <button onclick="filterOrders('completed')" class="tab-btn px-3 py-1.5 rounded-lg text-xs border border-white/10 text-gray-400 transition-all" data-filter="completed">Done</button>
+          </div>
+        </div>
+        <div id="ordersList" class="space-y-4">
+          <div class="text-center py-12 text-gray-600">
+            <i data-lucide="inbox" class="w-12 h-12 mx-auto mb-3 opacity-50"></i>
+            <p class="text-sm">No orders yet. Place your first order to get started!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== REFERRAL PAGE ========== -->
+<section id="page-referral" class="page-section">
+  <div class="min-h-screen pt-28 pb-20 px-4">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <div class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full glass neon-border-pink mb-6">
+          <i data-lucide="gift" class="w-4 h-4 text-neon-pink"></i>
+          <span class="text-xs font-medium text-neon-pink tracking-wider uppercase">Referral Program</span>
+        </div>
+        <h1 class="reveal reveal-delay-1 text-4xl md:text-5xl font-black text-white mb-4">Earn While You <span class="bg-gradient-to-r from-neon-pink to-neon-purple bg-clip-text text-transparent">Refer</span></h1>
+        <p class="reveal reveal-delay-2 text-gray-500 max-w-xl mx-auto">Invite friends and earn wallet bonus for every successful referral.</p>
+      </div>
+
+      <!-- Referral Stats -->
+      <div class="reveal grid grid-cols-3 gap-4 mb-10">
+        <div class="glass rounded-2xl p-6 text-center neon-border">
+          <p class="text-3xl font-black text-neon-blue" id="refCount">0</p>
+          <p class="text-xs text-gray-500 mt-1 uppercase tracking-wider">Referrals</p>
+        </div>
+        <div class="glass rounded-2xl p-6 text-center neon-border-purple">
+          <p class="text-3xl font-black text-neon-purple" id="refEarnings">₹0</p>
+          <p class="text-xs text-gray-500 mt-1 uppercase tracking-wider">Earned</p>
+        </div>
+        <div class="glass rounded-2xl p-6 text-center neon-border-pink">
+          <p class="text-3xl font-black text-neon-pink" id="refPending">0</p>
+          <p class="text-xs text-gray-500 mt-1 uppercase tracking-wider">Pending</p>
+        </div>
+      </div>
+
+      <!-- Referral Link -->
+      <div class="reveal glass rounded-2xl p-8 neon-border mb-8">
+        <h3 class="text-lg font-bold text-white mb-4">Your Referral Link</h3>
+        <div class="flex gap-3">
+          <input type="text" id="refLink" readonly class="input-neon flex-1 px-4 py-3 rounded-xl bg-dark-800 border border-white/10 text-white text-sm transition-all">
+          <button onclick="copyRefLink()" class="btn-glow px-6 py-3 rounded-xl font-semibold text-sm bg-gradient-to-r from-neon-blue to-neon-purple text-dark-900 transition-all flex items-center gap-2">
+            <i data-lucide="copy" class="w-4 h-4"></i> Copy
+          </button>
+        </div>
+      </div>
+
+      <!-- How It Works -->
+      <div class="reveal glass rounded-2xl p-8 neon-border-purple">
+        <h3 class="text-lg font-bold text-white mb-6">How It Works</h3>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="text-center">
+            <div class="w-14 h-14 rounded-full bg-neon-blue/10 flex items-center justify-center mx-auto mb-4"><span class="text-neon-blue font-bold text-xl">1</span></div>
+            <h4 class="text-sm font-bold text-white mb-2">Invite Friend</h4>
+            <p class="text-xs text-gray-500">Share your unique referral link with friends</p>
+          </div>
+          <div class="text-center">
+            <div class="w-14 h-14 rounded-full bg-neon-purple/10 flex items-center justify-center mx-auto mb-4"><span class="text-neon-purple font-bold text-xl">2</span></div>
+            <h4 class="text-sm font-bold text-white mb-2">Friend Signs Up & Buys</h4>
+            <p class="text-xs text-gray-500">Your friend registers and purchases any service</p>
+          </div>
+          <div class="text-center">
+            <div class="w-14 h-14 rounded-full bg-neon-pink/10 flex items-center justify-center mx-auto mb-4"><span class="text-neon-pink font-bold text-xl">3</span></div>
+            <h4 class="text-sm font-bold text-white mb-2">Earn Wallet Bonus</h4>
+            <p class="text-xs text-gray-500">Get ₹20 bonus credited to your wallet instantly</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SUPPORT PAGE ========== -->
+<section id="page-support" class="page-section">
+  <div class="min-h-screen pt-28 pb-20 px-4">
+    <div class="max-w-3xl mx-auto text-center">
+      <div class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full glass neon-border mb-6">
+        <i data-lucide="headphones" class="w-4 h-4 text-neon-blue"></i>
+        <span class="text-xs font-medium text-neon-blue tracking-wider uppercase">Support</span>
+      </div>
+      <h1 class="reveal reveal-delay-1 text-4xl md:text-5xl font-black text-white mb-4">Get <span class="bg-gradient-to-r from-neon-blue to-neon-cyan bg-clip-text text-transparent">Help</span></h1>
+      <p class="reveal reveal-delay-2 text-gray-500 mb-12 max-w-lg mx-auto">We're here to help you 24/7. Reach out to us on any of the platforms below.</p>
+
+      <div class="reveal grid sm:grid-cols-2 gap-6 mb-12">
+        <!-- Telegram -->
+        <a href="https://t.me/Low_priceee_bot" target="_blank" class="glass rounded-2xl p-8 neon-border card-hover group block">
+          <div class="w-16 h-16 rounded-2xl bg-[#229ED9]/10 flex items-center justify-center mx-auto mb-6 group-hover:bg-[#229ED9]/20 transition-colors">
+            <i data-lucide="send" class="w-8 h-8 text-[#229ED9]"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Telegram Support</h3>
+          <p class="text-sm text-gray-500 mb-4">Join our Telegram channel for instant support and updates</p>
+          <span class="text-sm font-semibold text-[#229ED9] flex items-center justify-center gap-2">@Low_priceee_bot <i data-lucide="external-link" class="w-3.5 h-3.5"></i></span>
+        </a>
+        <!-- Instagram -->
+        <a href="https://instagram.com/ffboostzone" target="_blank" class="glass rounded-2xl p-8 neon-border-pink card-hover group block">
+          <div class="w-16 h-16 rounded-2xl bg-pink-500/10 flex items-center justify-center mx-auto mb-6 group-hover:bg-pink-500/20 transition-colors">
+            <i data-lucide="instagram" class="w-8 h-8" style="color:#E1306C"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Instagram Support</h3>
+          <p class="text-sm text-gray-500 mb-4">Follow us on Instagram for latest offers and support</p>
+          <span class="text-sm font-semibold flex items-center justify-center gap-2" style="color:#E1306C">@ffboostzone <i data-lucide="external-link" class="w-3.5 h-3.5"></i></span>
+        </a>
+      </div>
+
+      <!-- FAQ -->
+      <div class="reveal glass rounded-2xl p-8 neon-border-purple text-left">
+        <h3 class="text-lg font-bold text-white mb-6 text-center">Frequently Asked Questions</h3>
+        <div class="space-y-4" id="faqContainer">
+          <div class="faq-item rounded-xl border border-white/5 overflow-hidden">
+            <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-5 py-4 text-left hover:bg-white/[0.02] transition-colors">
+              <span class="text-sm font-medium text-white">How long does delivery take?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-gray-500 transition-transform duration-300 faq-icon"></i>
+            </button>
+            <div class="faq-answer hidden px-5 pb-4"><p class="text-sm text-gray-400">Likes start delivering within 30 minutes of order approval. For monthly packs, likes are delivered daily as per the plan.</p></div>
+          </div>
+          <div class="faq-item rounded-xl border border-white/5 overflow-hidden">
+            <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-5 py-4 text-left hover:bg-white/[0.02] transition-colors">
+              <span class="text-sm font-medium text-white">Is my account safe?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-gray-500 transition-transform duration-300 faq-icon"></i>
+            </button>
+            <div class="faq-answer hidden px-5 pb-4"><p class="text-sm text-gray-400">Absolutely! We use 100% safe methods that comply with Free Fire's terms. Your account will never be at risk.</p></div>
+          </div>
+          <div class="faq-item rounded-xl border border-white/5 overflow-hidden">
+            <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-5 py-4 text-left hover:bg-white/[0.02] transition-colors">
+              <span class="text-sm font-medium text-white">What if I don't receive my likes?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-gray-500 transition-transform duration-300 faq-icon"></i>
+            </button>
+            <div class="faq-answer hidden px-5 pb-4"><p class="text-sm text-gray-400">If you face any issues, contact us on Telegram immediately. We'll resolve it or provide a full refund.</p></div>
+          </div>
+          <div class="faq-item rounded-xl border border-white/5 overflow-hidden">
+            <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-5 py-4 text-left hover:bg-white/[0.02] transition-colors">
+              <span class="text-sm font-medium text-white">Can I get a refund?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-gray-500 transition-transform duration-300 faq-icon"></i>
+            </button>
+            <div class="faq-answer hidden px-5 pb-4"><p class="text-sm text-gray-400">Refunds are processed if we fail to deliver within the promised timeframe. Contact support for refund requests.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ADMIN PAGE ========== -->
+<section id="page-admin" class="page-section">
+  <div class="min-h-screen pt-28 pb-20 px-4">
+    <div class="max-w-7xl mx-auto">
+      <!-- Admin Header -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between mb-10">
+        <div>
+          <h1 class="reveal text-3xl md:text-4xl font-black text-white mb-2">Admin <span class="bg-gradient-to-r from-neon-pink to-neon-purple bg-clip-text text-transparent">Panel</span></h1>
+          <p class="reveal reveal-delay-1 text-sm text-gray-500">Manage orders, users, and platform analytics</p>
+        </div>
+        <button onclick="logoutAdmin()" class="reveal reveal-delay-2 mt-4 md:mt-0 px-6 py-3 rounded-xl text-sm font-semibold text-red-400 border border-red-400/30 hover:bg-red-400/10 transition-all">
+          <span class="flex items-center gap-2"><i data-lucide="log-out" class="w-4 h-4"></i> Logout Admin</span>
+        </button>
+      </div>
+
+      <!-- Admin Stats -->
+      <div class="reveal grid grid-cols-2 lg:grid-cols-5 gap-4 mb-10">
+        <div class="glass rounded-2xl p-5 neon-border stat-glow">
+          <p class="text-xs text-gray-500 uppercase tracking-wider mb-1">Total Orders</p>
+          <p class="text-2xl font-bold text-neon-blue" id="adminTotalOrders">0</p>
+        </div>
+        <div class="glass rounded-2xl p-5 neon-border-purple stat-glow">
+          <p class="text-xs text-gray-500 uppercase tracking-wider mb-1">Total Revenue</p>
+          <p class="text-2xl font-bold text-neon-purple" id="adminRevenue">₹0</p>
+        </div>
+        <div class="glass rounded-2xl p-5 neon-border-pink stat-glow">
+          <p class="text-xs text-gray-500 uppercase tracking-wider mb-1">Active Orders</p>
+          <p class="text-2xl font-bold text-neon-pink" id="adminActiveOrders">0</p>
+        </div>
+        <div class="glass rounded-2xl p-5 neon-border stat-glow">
+          <p class="text-xs text-gray-500 uppercase tracking-wider mb-1">Completed</p>
+          <p class="text-2xl font-bold text-neon-cyan" id="adminCompleted">0</p>
+        </div>
+        <div class="glass rounded-2xl p-5 neon-border-purple stat-glow">
+          <p class="text-xs text-gray-500 uppercase tracking-wider mb-1">Total Users</p>
+          <p class="text-2xl font-bold text-neon-purple" id="adminUsers">0</p>
+        </div>
+      </div>
+
+      <!-- Admin Controls -->
+      <div class="reveal glass rounded-2xl p-6 md:p-8 neon-border mb-8">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6">
+          <h3 class="text-lg font-bold text-white flex items-center gap-2"><i data-lucide="list" class="w-5 h-5 text-neon-blue"></i> All Orders</h3>
+          <div class="flex gap-3 w-full md:w-auto">
+            <div class="relative flex-1 md:flex-initial">
+              <i data-lucide="search" class="w-4 h-4 text-gray-500 absolute left-3 top-1/2 -translate-y-1/2"></i>
+              <input type="text" id="adminSearch" oninput="renderAdminOrders()" placeholder="Search by UID or Order ID" class="input-neon w-full md:w-64 pl-10 pr-4 py-2.5 rounded-xl bg-dark-800 border border-white/10 text-white text-sm placeholder-gray-600 transition-all">
+            </div>
+            <select id="adminFilter" onchange="renderAdminOrders()" class="input-neon px-4 py-2.5 rounded-xl bg-dark-800 border border-white/10 text-white text-sm transition-all appearance-none cursor-pointer">
+              <option value="all">All Status</option>
+              <option value="pending">Pending</option>
+              <option value="approved">Approved</option>
+              <option value="completed">Completed</option>
+              <option value="rejected">Rejected</option>
+            </select>
+          </div>
+        </div>
+        <div id="adminOrdersList" class="space-y-3 max-h-[600px] overflow-y-auto pr-2"></div>
+      </div>
+
+      <!-- Pricing Management -->
+      <div class="reveal glass rounded-2xl p-6 md:p-8 neon-border-purple">
+        <h3 class="text-lg font-bold text-white flex items-center gap-2 mb-6"><i data-lucide="settings" class="w-5 h-5 text-neon-purple"></i> Manage Pricing Plans</h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4" id="adminPricing"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="relative z-10 border-t border-white/5 mt-10">
+  <div class="max-w-6xl mx-auto px-4 py-16">
+    <div class="grid md:grid-cols-4 gap-10 mb-12">
+      <div class="md:col-span-1">
+        <a href="#" onclick="showPage('home')" class="flex items-center gap-3 mb-4">
+          <img src="https://z-cdn-media.chatglm.cn/files/461b3612-7342-47e8-8b05-4039623a827a.jpeg?auth_key=1874765234-a3056a92981c4855a8a7c9c472b11010-0-b21811d6ef02195cc58363881c0d15f0" alt="Frost Boost Zone" class="logo-glow w-10 h-10 rounded-xl object-cover">
+          <span class="text-sm font-bold bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent">Frost Boost Zone</span>
+        </a>
+        <p class="text-xs text-gray-600 leading-relaxed">Premium Free Fire Likes Boosting Platform. Trusted by thousands of gamers worldwide.</p>
+      </div>
+      <div>
+        <h4 class="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4">Quick Links</h4>
+        <div class="space-y-3">
+          <a href="#" onclick="showPage('pricing')" class="block text-sm text-gray-500 hover:text-neon-blue transition-colors">Pricing</a>
+          <a href="#" onclick="showPage('dashboard')" class="block text-sm text-gray-500 hover:text-neon-blue transition-colors">Dashboard</a>
+          <a href="#" onclick="showPage('referral')" class="block text-sm text-gray-500 hover:text-neon-blue transition-colors">Referral</a>
+          <a href="#" onclick="showPage('support')" class="block text-sm text-gray-500 hover:text-neon-blue transition-colors">Support</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4">Social</h4>
+        <div class="space-y-3">
+          <a href="https://t.me/Low_priceee_bot" target="_blank" class="block text-sm text-gray-500 hover:text-[#229ED9] transition-colors">Telegram</a>
+          <a href="https://instagram.com/ffboostzone" target="_blank" class="block text-sm text-gray-500 hover:text-pink-400 transition-colors">Instagram</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4">Contact</h4>
+        <div class="space-y-3">
+          <a href="https://t.me/Low_priceee_bot" target="_blank" class="flex items-center gap-2 text-sm text-gray-500 hover:text-[#229ED9] transition-colors">
+            <i data-lucide="send" class="w-4 h-4"></i> @Low_priceee_bot
+          </a>
+          <a href="https://instagram.com/ffboostzone" target="_blank" class="flex items-center gap-2 text-sm text-gray-500 hover:text-pink-400 transition-colors">
+            <i data-lucide="instagram" class="w-4 h-4"></i> @ffboostzone
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="neon-line mb-8"></div>
+    <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-xs text-gray-600">© 2026 Frost Boost Zone. All Rights Reserved.</p>
+      <p class="text-xs text-gray-700">Premium Free Fire Likes Boosting Platform</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ==================== DATA LAYER ====================
+const PACKAGES = [
+  { id:'demo', name:'Demo Pack', likes:'200 Likes', price:20, color:'blue', popular:false },
+  { id:'1month', name:'1 Month Pack', likes:'7,800 Likes (260/day)', price:150, color:'purple', popular:true },
+  { id:'2month', name:'2 Month Pack', likes:'15,600 Likes (260/day)', price:300, color:'pink', popular:false },
+  { id:'3month', name:'3 Month Pack', likes:'23,400 Likes (260/day)', price:425, color:'cyan', popular:false }
+];
+
+function getStore(key, def) { try { return JSON.parse(localStorage.getItem(key)) || def; } catch(e) { return def; } }
+function setStore(key, val) { localStorage.setItem(key, JSON.stringify(val)); }
+
+let currentUser = getStore('ffbz_currentUser', null);
+let users = getStore('ffbz_users', []);
+let orders = getStore('ffbz_orders', []);
+let referrals = getStore('ffbz_referrals', []);
+let pricing = PACKAGES; setStore('ffbz_pricing_v2', PACKAGES);
+
+// ==================== PARTICLES ====================
+function createParticles() {
+  const c = document.getElementById('particles');
+  const colors = ['rgba(0,212,255,','rgba(139,92,246,','rgba(236,72,153,','rgba(6,255,208,'];
+  for(let i=0;i<30;i++){
+    const p = document.createElement('div');
+    p.className='particle';
+    const size = Math.random()*3+1;
+    const color = colors[Math.floor(Math.random()*colors.length)];
+    p.style.cssText=`width:${size}px;height:${size}px;left:${Math.random()*100}%;background:${color}${Math.random()*0.5+0.2});animation-duration:${Math.random()*10+8}s;animation-delay:${Math.random()*10}s;`;
+    c.appendChild(p);
+  }
+}
+createParticles();
+
+// ==================== NAVIGATION ====================
+let currentPage = 'home';
+function showPage(page) {
+  if((page==='dashboard'||page==='referral') && !currentUser){showAuthModal('login');return;}
+  if(page==='admin'){showAuthModal('admin');return;}
+  document.querySelectorAll('.page-section').forEach(s=>s.classList.remove('active'));
+  document.getElementById('page-'+page).classList.add('active');
+  currentPage = page;
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(page==='dashboard') renderDashboard();
+  if(page==='referral') renderReferral();
+  if(page==='pricing') renderPricingPage();
+  if(page==='home') renderHomePricing();
+  setTimeout(initReveal,100);
+  setTimeout(animateCounters,300);
+}
+
+function toggleMobileMenu(){document.getElementById('mobileMenu').classList.toggle('open');}
+
+// Navbar scroll
+window.addEventListener('scroll',()=>{
+  const n=document.getElementById('navbar');
+  if(window.scrollY>50){n.classList.add('glass-strong');n.style.borderBottom='1px solid rgba(255,255,255,0.05)';}
+  else{n.classList.remove('glass-strong');n.style.borderBottom='none';}
+});
+
+// ==================== AUTH ====================
+function showAuthModal(type){
+  const m=document.getElementById('authModal');
+  const c=document.getElementById('authContent');
+  if(type==='admin'){
+    c.innerHTML=`
+      <h2 class="text-xl font-bold text-white mb-1">Admin Login</h2>
+      <p class="text-sm text-gray-500 mb-6">Enter admin credentials</p>
+      <form onsubmit="adminLogin(event)" class="space-y-4">
+        <input type="text" id="adminUser" required placeholder="Admin Username" class="input-neon w-full px-4 py-3 rounded-xl bg-dark-800 border border-white/10 text-white text-sm placeholder-gray-600">
+        <input type="password" id="adminPass" required placeholder="Admin Password" class="input-neon w-full px-4 py-3 rounded-xl bg-dark-800 border border-white/10 text-white text-sm placeholder-gray-600">
+        <button type="submit" class="btn-glow w-full py-3 rounded-xl font-semibold text-sm bg-gradient-to-r from-neon-pink to-neon-purple text-white">Login as Admin</button>
+      </form>
+      <p class="text-xs text-gray-600 text-center mt-4">Default: admin / admin123</p>
+    `;
+    m.classList.add('show');
+    return;
+  }
+  if(type==='login'){
+    c.innerHTML=`
+      <h2 class="text-xl font-bold text-white mb-1">Welcome Back</h2>
+      <p class="text-sm text-gray-500 mb-6">Login to your Frost Boost Zone account</p>
+      <form onsubmit="loginUser(event)" class="space-y-4">
+        <input type="text" id="loginUsername" required placeholder="Username" class="input-neon w-full px-4 py-3 rounded-xl bg-dark-800 border border-white/10 text-white text-sm placeholder-gray-600">
+        <input type="password" id="loginPassword" required placeholder="Password" class="input-neon w-full px-4 py-3 rounded-xl bg-dark-800 border border-white/10 text-white text-sm placeholder-gray-600">
+        <button type="submit" class="btn-glow w-full py-3 rounded-xl font-semibold text-sm bg-gradient-to-r from-neon-blue to-neon-purple text-dark-900">Login</button>
+      </form>
+      <p class="text-sm text-gray-500 text-center mt-4">Don't have an account? <a href="#" onclick="showAuthModal('signup')" class="text-neon-blue hover:underline">Sign Up</a></p>
+    `;
+  } else {
+    // Check if referred
+    const ref = new URLSearchParams(window.location.search).get('ref');
+    c.innerHTML=`
+      <h2 class="text-xl font-bold text-white mb-1">Create Account</h2>
+      <p class="text-sm text-gray-500 mb-6">Join Frost Boost Zone today</p>
+      <form onsubmit="signupUser(event)" class="space-y-4">
+        <input type="text" id="signupName" required placeholder="Display Name" class="input-neon w-full px-4 py-3 rounded-xl bg-dark-800 border border-white/10 text-white text-sm placeholder-gray-600">
+        <input type="text" id="signupUsername" required placeholder="Username" class="input-neon w-full px-4 py-3 rounded-xl bg-dark-800 border border-white/10 text-white text-sm placeholder-gray-600">
+        <input type="password" id="signupPassword" required placeholder="Password (min 6 chars)" minlength="6" class="input-neon w-full px-4 py-3 rounded-xl bg-dark-800 border border-white/10 text-white text-sm placeholder-gray-600">
+        ${ref?`<input type="hidden" id="signupRef" value="${ref}"><p class="text-xs text-neon-cyan flex items-center gap-1"><i data-lucide="gift" class="w-3 h-3"></i> Referred by ${ref}</p>`:''}
+        <button type="submit" class="btn-glow w-full py-3 rounded-xl font-semibold text-sm bg-gradient-to-r from-neon-blue to-neon-purple text-dark-900">Create Account</button>
+      </form>
+      <p class="text-sm text-gray-500 text-center mt-4">Already have an account? <a href="#" onclick="showAuthModal('login')" class="text-neon-blue hover:underline">Login</a></p>
+    `;
+  }
+  m.classList.add('show');
+  setTimeout(()=>lucide.createIcons(),50);
+}
+function closeAuthModal(){document.getElementById('authModal').classList.remove('show');}
+
+function loginUser(e){
+  e.preventDefault();
+  const u=document.getElementById('loginUsername').value.trim();
+  const p=document.getElementById('loginPassword').value;
+  const user=users.find(x=>x.username===u&&x.password===p);
+  if(!user){showToast('Invalid username or password','error');return;}
+  currentUser=user;setStore('ffbz_currentUser',currentUser);closeAuthModal();updateAuthUI();showToast('Welcome back, '+user.name+'!','success');
+  if(currentPage==='home')showPage('dashboard');
+}
+function signupUser(e){
+  e.preventDefault();
+  const name=document.getElementById('signupName').value.trim();
+  const username=document.getElementById('signupUsername').value.trim().toLowerCase();
+  const password=document.getElementById('signupPassword').value;
+  const ref=document.getElementById('signupRef')?.value||null;
+  if(users.find(x=>x.username===username)){showToast('Username already taken','error');return;}
+  const user={id:Date.now(),name,username,password,wallet:0,referrals:0,refEarnings:0,createdAt:new Date().toISOString()};
+  users.push(user);setStore('ffbz_users',users);
+  // Handle referral
+  if(ref){
+    const referrer=users.find(x=>x.username===ref);
+    if(referrer){
+      referrer.wallet+=20;referrer.referrals+=1;referrer.refEarnings+=20;
+      setStore('ffbz_users',users);
+      referrals.push({referrer:ref,referred:username,date:new Date().toISOString(),bonus:20});
+      setStore('ffbz_referrals',referrals);
+    }
+  }
+  currentUser=user;setStore('ffbz_currentUser',currentUser);closeAuthModal();updateAuthUI();
+  showToast('Account created successfully!','success');showPage('dashboard');
+}
+function logoutUser(){currentUser=null;localStorage.removeItem('ffbz_currentUser');updateAuthUI();showPage('home');showToast('Logged out','success');}
+
+function adminLogin(e){
+  e.preventDefault();
+  const u=document.getElementById('adminUser').value;
+  const p=document.getElementById('adminPass').value;
+  if(u==='admin'&&p==='admin123'){closeAuthModal();showPage('admin');renderAdmin();showToast('Admin access granted','success');}
+  else{showToast('Invalid admin credentials','error');}
+}
+function logoutAdmin(){showPage('home');showToast('Admin logged out','success');}
+
+function updateAuthUI(){
+  const lb=document.getElementById('loginBtn');
+  const sb=document.getElementById('signupBtn');
+  if(currentUser){lb.textContent=currentUser.name;lb.onclick=()=>showPage('dashboard');sb.textContent='Logout';sb.onclick=logoutUser;sb.classList.remove('hidden');}
+  else{lb.textContent='Login';lb.onclick=()=>showAuthModal('login');sb.textContent='Signup';sb.onclick=()=>showAuthModal('signup');}
+}
+updateAuthUI();
+
+// ==================== TOAST ====================
+function showToast(msg,type='success'){
+  const t=document.getElementById('toast');
+  const icon=document.getElementById('toast-icon');
+  const m=document.getElementById('toast-msg');
+  m.textContent=msg;
+  const colors={success:'text-green-400',error:'text-red-400',info:'text-neon-blue'};
+  const icons={success:'check-circle',error:'alert-circle',info:'info'};
+  icon.innerHTML=`<i data-lucide="${icons[type]}" class="w-5 h-5 ${colors[type]}"></i>`;
+  t.classList.add('show');lucide.createIcons();
+  setTimeout(()=>t.classList.remove('show'),3500);
+}
+
+// ==================== PRICING CARDS ====================
+function getColorClasses(color){
+  const map={
+    blue:{border:'neon-border',text:'text-neon-blue',bg:'bg-neon-blue/10',gradient:'from-neon-blue to-cyan-400',shadow:'hover:shadow-neon-blue/20'},
+    purple:{border:'neon-border-purple',text:'text-neon-purple',bg:'bg-neon-purple/10',gradient:'from-neon-purple to-violet-400',shadow:'hover:shadow-neon-purple/20'},
+    pink:{border:'neon-border-pink',text:'text-neon-pink',bg:'bg-neon-pink/10',gradient:'from-neon-pink to-rose-400',shadow:'hover:shadow-neon-pink/20'},
+    cyan:{border:'neon-border',text:'text-neon-cyan',bg:'bg-neon-cyan/10',gradient:'from-neon-cyan to-emerald-400',shadow:'hover:shadow-neon-cyan/20'}
+  };
+  return map[color]||map.blue;
+}
+
+function renderPricingCard(pkg,compact=false){
+  const c=getColorClasses(pkg.color);
+  return`
+    <div class="glass rounded-2xl ${compact?'p-5':'p-6 md:p-8'} ${c.border} card-hover relative overflow-hidden group">
+      ${pkg.popular?`<div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-gradient-to-r ${c.gradient} text-dark-900 text-[10px] font-bold uppercase tracking-wider">Popular</div>`:''}
+      <div class="float-like ${c.text}" style="position:relative;top:0;left:0;opacity:0.15;margin-bottom:${compact?'0.5rem':'1rem'};display:block"><i data-lucide="heart" class="${compact?'w-6 h-6':'w-8 h-8'}"></i></div>
+      <h3 class="${compact?'text-sm':'text-lg'} font-bold text-white mb-1">${pkg.name}</h3>
+      <p class="${compact?'text-xs':'text-sm'} text-gray-500 mb-4">${pkg.likes}</p>
+      <div class="flex items-baseline gap-1 mb-${compact?'4':'6'}">
+        <span class="${compact?'text-2xl':'text-4xl'} font-black ${c.text}">₹${pkg.price}</span>
+      </div>
+      <button onclick="selectPackage('${pkg.id}')" class="btn-glow w-full py-${compact?'2.5':'3'} rounded-xl font-semibold text-sm bg-gradient-to-r ${c.gradient} text-dark-900 transition-all ${c.shadow}">
+        Buy Now
+      </button>
+    </div>
+  `;
+}
+
+function renderHomePricing(){
+  document.getElementById('homePricingCards').innerHTML=pricing.slice(0,4).map(p=>renderPricingCard(p,true)).join('');
+  setTimeout(()=>lucide.createIcons(),50);
+}
+function renderPricingPage(){
+  document.getElementById('pricingCards').innerHTML=pricing.map(p=>renderPricingCard(p)).join('');
+  setTimeout(()=>lucide.createIcons(),50);
+}
+
+function selectPackage(id){
+  if(!currentUser){showAuthModal('signup');return;}
+  showPage('order');
+  setTimeout(()=>{document.getElementById('orderPackage').value=id;},200);
+}
+function requestCustomPack(){
+  const n=parseInt(document.getElementById('customLikes').value);
+  if(!n||n<100){showToast('Enter at least 100 likes','error');return;}
+  showToast('Custom pack request sent! We\'ll contact you on Telegram.','info');
+  document.getElementById('customLikes').value='';
+}
+
+// ==================== ORDER SYSTEM ====================
+function handleSSUpload(input){
+  const label=document.getElementById('ssLabel');
+  if(input.files&&input.files[0]) label.textContent=input.files[0].name;
+}
+
+function submitOrder(e){
+  e.preventDefault();
+  if(!currentUser){showAuthModal('signup');return;}
+  const gameName=document.getElementById('gameName').value.trim();
+  const gameUID=document.getElementById('gameUID').value.trim();
+  const pkg=document.getElementById('orderPackage').value;
+  const utr=document.getElementById('paymentUTR').value.trim();
+  if(!pkg){showToast('Please select a package','error');return;}
+  if(!/^[0-9A-Za-z]{8,20}$/.test(utr)){showToast('Invalid UTR format (8-20 alphanumeric chars)','error');return;}
+  const pkgData=pricing.find(p=>p.id===pkg);
+  const orderId='FFBZ-'+Date.now().toString(36).toUpperCase();
+  const order={
+    id:orderId,
+    userId:currentUser.id,
+    username:currentUser.username,
+    gameName,
+    gameUID,
+    package:pkg,
+    packageName:pkgData.name,
+    packagePrice:pkgData.price,
+    utr,
+    status:'pending',
+    progress:0,
+    timestamp:new Date().toISOString(),
+    likesDelivered:0
+  };
+  orders.push(order);setStore('ffbz_orders',orders);
+  // Show result
+  document.getElementById('orderForm').reset();
+  document.getElementById('ssLabel').textContent='Upload Screenshot (Optional)';
+  const r=document.getElementById('orderResult');
+  r.classList.remove('hidden');
+  document.getElementById('orderDetails').innerHTML=`
+    <p>Order ID: <span class="text-neon-blue font-semibold">${orderId}</span></p>
+    <p>Package: <span class="text-white font-medium">${pkgData.name}</span></p>
+    <p>Amount: <span class="text-neon-purple font-semibold">₹${pkgData.price}</span></p>
+    <p>Status: <span class="text-yellow-400 font-medium">Pending Verification</span></p>
+    <p class="text-xs text-gray-600 mt-2">${new Date().toLocaleString()}</p>
+  `;
+  showToast('Order submitted successfully!','success');
+  setTimeout(()=>lucide.createIcons(),50);
+}
+
+// ==================== DASHBOARD ====================
+let currentFilter='all';
+function filterOrders(filter){
+  currentFilter=filter;
+  document.querySelectorAll('[data-filter]').forEach(b=>{
+    b.classList.toggle('active',b.dataset.filter===filter);
+  });
+  renderDashboardOrders();
+}
+
+function renderDashboard(){
+  if(!currentUser)return;
+  document.getElementById('dashWelcome').textContent='Welcome back, '+currentUser.name;
+  const userOrders=orders.filter(o=>o.userId===currentUser.id);
+  document.getElementById('walletBalance').textContent='₹'+currentUser.wallet;
+  document.getElementById('totalOrders').textContent=userOrders.length;
+  document.getElementById('activeOrders').textContent=userOrders.filter(o=>o.status==='approved').length;
+  document.getElementById('totalLikes').textContent=userOrders.reduce((s,o)=>s+(o.likesDelivered||0),0);
+  renderDashboardOrders();
+  setTimeout(()=>lucide.createIcons(),50);
+}
+
+function renderDashboardOrders(){
+  if(!currentUser)return;
+  let userOrders=orders.filter(o=>o.userId===currentUser.id);
+  if(currentFilter!=='all') userOrders=userOrders.filter(o=>o.status===currentFilter);
+  const container=document.getElementById('ordersList');
+  if(userOrders.length===0){
+    container.innerHTML=`<div class="text-center py-12 text-gray-600"><i data-lucide="inbox" class="w-12 h-12 mx-auto mb-3 opacity-50"></i><p class="text-sm">No orders found</p></div>`;
+    setTimeout(()=>lucide.createIcons(),50);return;
+  }
+  container.innerHTML=userOrders.reverse().map(o=>{
+    const statusColors={pending:'text-yellow-400 bg-yellow-400/10 border-yellow-400/20',approved:'text-neon-blue bg-neon-blue/10 border-neon-blue/20',completed:'text-green-400 bg-green-400/10 border-green-400/20',rejected:'text-red-400 bg-red-400/10 border-red-400/20'};
+    const s=statusColors[o.status]||statusColors.pending;
+    const progressMap={pending:0,approved:Math.min(o.progress||Math.floor(Math.random()*60)+20,95),completed:100,rejected:0};
+    const prog=progressMap[o.status];
+    return`
+      <div class="rounded-xl border border-white/5 bg-dark-800/50 p-5 hover:border-white/10 transition-all">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+          <div>
+            <p class="text-sm font-bold text-white">${o.packageName}</p>
+            <p class="text-xs text-gray-600">Order: ${o.id} · UID: ${o.gameUID}</p>
+          </div>
+          <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider border ${s}">${o.status}</span>
+        </div>
+        <div class="flex items-center justify-between text-xs text-gray-500 mb-2">
+          <span>Likes: ${o.likesDelivered||0}</span>
+          <span>₹${o.packagePrice}</span>
+          <span>${new Date(o.timestamp).toLocaleDateString()}</span>
+        </div>
+        ${o.status!=='rejected'?`<div class="w-full h-1.5 rounded-full bg-dark-700 overflow-hidden"><div class="h-full rounded-full progress-bar transition-all duration-1000" style="width:${prog}%"></div></div>`:''}
+      </div>
+    `;
+  }).join('');
+  setTimeout(()=>lucide.createIcons(),50);
+}
+
+// ==================== REFERRAL ====================
+function renderReferral(){
+  if(!currentUser)return;
+  document.getElementById('refCount').textContent=currentUser.referrals||0;
+  document.getElementById('refEarnings').textContent='₹'+(currentUser.refEarnings||0);
+  document.getElementById('refPending').textContent='0';
+  document.getElementById('refLink').value=window.location.origin+window.location.pathname+'?ref='+currentUser.username;
+  setTimeout(()=>lucide.createIcons(),50);
+}
+function copyRefLink(){
+  const input=document.getElementById('refLink');
+  navigator.clipboard.writeText(input.value).then(()=>showToast('Referral link copied!','success')).catch(()=>{input.select();document.execCommand('copy');showToast('Referral link copied!','success');});
+}
+
+// ==================== ADMIN ====================
+function renderAdmin(){
+  const totalRev=orders.filter(o=>o.status!=='rejected').reduce((s,o)=>s+o.packagePrice,0);
+  document.getElementById('adminTotalOrders').textContent=orders.length;
+  document.getElementById('adminRevenue').textContent='₹'+totalRev;
+  document.getElementById('adminActiveOrders').textContent=orders.filter(o=>o.status==='approved').length;
+  document.getElementById('adminCompleted').textContent=orders.filter(o=>o.status==='completed').length;
+  document.getElementById('adminUsers').textContent=users.length;
+  renderAdminOrders();
+  renderAdminPricing();
+  setTimeout(()=>lucide.createIcons(),50);
+}
+
+function renderAdminOrders(){
+  const search=document.getElementById('adminSearch')?.value.toLowerCase()||'';
+  const filter=document.getElementById('adminFilter')?.value||'all';
+  let filtered=orders;
+  if(search) filtered=filtered.filter(o=>o.gameUID.includes(search)||o.id.toLowerCase().includes(search));
+  if(filter!=='all') filtered=filtered.filter(o=>o.status===filter);
+  const container=document.getElementById('adminOrdersList');
+  if(!container)return;
+  if(filtered.length===0){
+    container.innerHTML=`<div class="text-center py-8 text-gray-600"><p class="text-sm">No orders found</p></div>`;
+    setTimeout(()=>lucide.createIcons(),50);return;
+  }
+  container.innerHTML=filtered.reverse().map(o=>{
+    const statusColors={pending:'text-yellow-400',approved:'text-neon-blue',completed:'text-green-400',rejected:'text-red-400'};
+    return`
+      <div class="rounded-xl border border-white/5 bg-dark-800/50 p-4 hover:border-white/10 transition-all">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+          <div class="flex-1 min-w-0">
+            <div class="flex items-center gap-3 flex-wrap">
+              <p class="text-sm font-bold text-white">${o.id}</p>
+              <span class="text-xs font-bold uppercase ${statusColors[o.status]||''}">${o.status}</span>
+            </div>
+            <div class="flex flex-wrap gap-x-4 gap-y-1 mt-1 text-xs text-gray-500">
+              <span>User: ${o.username||'Guest'}</span>
+              <span>UID: ${o.gameUID}</span>
+              <span>IGN: ${o.gameName}</span>
+              <span>PKG: ${o.packageName}</span>
+              <span>₹${o.packagePrice}</span>
+              <span>UTR: ${o.utr}</span>
+            </div>
+            <p class="text-[10px] text-gray-700 mt-1">${new Date(o.timestamp).toLocaleString()}</p>
+          </div>
+          <div class="flex gap-2 flex-shrink-0">
+            ${o.status==='pending'?`
+              <button onclick="updateOrderStatus('${o.id}','approved')" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-green-400 border border-green-400/30 hover:bg-green-400/10 transition-all">Approve</button>
+              <button onclick="updateOrderStatus('${o.id}','rejected')" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-red-400 border border-red-400/30 hover:bg-red-400/10 transition-all">Reject</button>
+            `:''}
+            ${o.status==='approved'?`
+              <button onclick="updateOrderStatus('${o.id}','completed')" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-neon-blue border border-neon-blue/30 hover:bg-neon-blue/10 transition-all">Complete</button>
+            `:''}
+            <button onclick="deleteOrder('${o.id}')" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-gray-500 border border-white/10 hover:bg-red-400/10 hover:text-red-400 hover:border-red-400/30 transition-all">Delete</button>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('');
+  setTimeout(()=>lucide.createIcons(),50);
+}
+
+function updateOrderStatus(id,status){
+  const idx=orders.findIndex(o=>o.id===id);
+  if(idx===-1)return;
+  orders[idx].status=status;
+  if(status==='completed') orders[idx].likesDelivered=200;
+  if(status==='approved') orders[idx].progress=Math.floor(Math.random()*60)+20;
+  setStore('ffbz_orders',orders);
+  renderAdmin();
+  showToast(`Order ${id} → ${status}`,'success');
+}
+
+function deleteOrder(id){
+  orders=orders.filter(o=>o.id!==id);
+  setStore('ffbz_orders',orders);
+  renderAdmin();
+  showToast('Order deleted','info');
+}
+
+function renderAdminPricing(){
+  const container=document.getElementById('adminPricing');
+  if(!container)return;
+  container.innerHTML=pricing.map((p,i)=>`
+    <div class="rounded-xl border border-white/5 bg-dark-800/50 p-4">
+      <p class="text-sm font-bold text-white mb-1">${p.name}</p>
+      <p class="text-xs text-gray-500 mb-3">${p.likes}</p>
+      <input type="number" value="${p.price}" onchange="updatePricing(${i},this.value)" class="input-neon w-full px-3 py-2 rounded-lg bg-dark-900 border border-white/10 text-white text-sm mb-2">
+      <p class="text-[10px] text-gray-600">Edit price & press Enter</p>
+    </div>
+  `).join('');
+}
+
+function updatePricing(idx,val){
+  pricing[idx].price=parseInt(val)||0;
+  setStore('ffbz_pricing',pricing);
+  showToast('Price updated','success');
+}
+
+// ==================== FAQ ====================
+function toggleFaq(btn){
+  const answer=btn.nextElementSibling;
+  const icon=btn.querySelector('.faq-icon');
+  const isOpen=!answer.classList.contains('hidden');
+  document.querySelectorAll('.faq-answer').forEach(a=>a.classList.add('hidden'));
+  document.querySelectorAll('.faq-icon').forEach(i=>i.style.transform='rotate(0deg)');
+  if(!isOpen){answer.classList.remove('hidden');icon.style.transform='rotate(180deg)';}
+}
+
+// ==================== COUNTERS ====================
+function animateCounters(){
+  document.querySelectorAll('.counter-num[data-target]').forEach(el=>{
+    if(el.dataset.animated)return;
+    const rect=el.getBoundingClientRect();
+    if(rect.top>window.innerHeight||rect.bottom<0)return;
+    el.dataset.animated='true';
+    const target=parseInt(el.dataset.target);
+    let current=0;
+    const step=target/60;
+    const timer=setInterval(()=>{
+      current+=step;
+      if(current>=target){current=target;clearInterval(timer);}
+      el.textContent=Math.floor(current).toLocaleString();
+    },25);
+  });
+}
+
+// ==================== REVEAL ====================
+function initReveal(){
+  const observer=new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add('visible');});
+  },{threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+}
+
+// ==================== SIMULATE ORDER PROGRESS ====================
+setInterval(()=>{
+  orders.forEach(o=>{
+    if(o.status==='approved'&&o.progress<95){
+      o.progress=Math.min((o.progress||0)+Math.floor(Math.random()*3),95);
+      o.likesDelivered=Math.floor(o.progress*2);
+    }
+  });
+  setStore('ffbz_orders',orders);
+  if(currentPage==='dashboard')renderDashboard();
+  if(currentPage==='admin')renderAdmin();
+},10000);
+
+// ==================== INIT ====================
+renderHomePricing();
+initReveal();
+setTimeout(animateCounters,500);
+setTimeout(()=>lucide.createIcons(),100);
+window.addEventListener('scroll',animateCounters);
+
+// Handle referral URL
+const urlRef=new URLSearchParams(window.location.search).get('ref');
+if(urlRef){setTimeout(()=>showAuthModal('signup'),1000);}
+</script>
+</body>
+</html>
